@@ -1,0 +1,26 @@
+Python 3.12.16
+test_empty_summary (test_prototype.AlgorithmTests.test_empty_summary) ... ok
+test_interval_can_touch (test_prototype.AlgorithmTests.test_interval_can_touch) ... ok
+test_invalid_duration (test_prototype.AlgorithmTests.test_invalid_duration) ... ok
+test_negative_score (test_prototype.AlgorithmTests.test_negative_score) ... ok
+test_noncanonical_time (test_prototype.AlgorithmTests.test_noncanonical_time) ... ok
+test_overlap_with_training (test_prototype.AlgorithmTests.test_overlap_with_training) ... ok
+test_two_conflicts_sorted (test_prototype.AlgorithmTests.test_two_conflicts_sorted) ... ok
+test_wins_draws_losses_and_filtering (test_prototype.AlgorithmTests.test_wins_draws_losses_and_filtering) ... ok
+test_bad_interval (test_prototype.StorageTests.test_bad_interval) ... ok
+test_duplicate_registration (test_prototype.StorageTests.test_duplicate_registration) ... ok
+test_foreign_keys (test_prototype.StorageTests.test_foreign_keys) ... ok
+test_read_back_matches (test_prototype.StorageTests.test_read_back_matches) ... ok
+test_reject_result_for_training (test_prototype.StorageTests.test_reject_result_for_training) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.024s
+
+OK
+Conflicts: M1, T1
+Played, won, drawn, lost, scored, conceded: 3 1 1 1 3 3
+SQLite: 3.53.1
+Database integrity: ok
+Foreign key violations: 0
+javac 21.0.9
+Java: 7 checks passed
